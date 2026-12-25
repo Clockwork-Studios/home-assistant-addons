@@ -13,4 +13,6 @@ https://github.com/Clockwork-Studios/home-assistant-addons
 ## Available apps
 - **Jooan ONVIF Adapter** — works around malformed SOAP handling on compatible Jooan cameras while preserving the native ONVIF integration.
 
+- **Network Companion** — site-local network diagnostics for DNS, TCP, and HTTP(S), with an authenticated dashboard.
+
 See the individual app documentation for configuration. No site-specific settings or credentials are included in this repository.
