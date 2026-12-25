@@ -1,0 +1,18 @@
+name: Jooan ONVIF Adapter
+version: "0.1.0"
+slug: jooan_onvif_adapter
+description: Compatibility proxy for Jooan cameras with broken ONVIF SOAP namespace and event handling.
+url: https://github.com/Clockwork-Studios/home-assistant-addons/tree/main/jooan_onvif_adapter
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+init: false
+host_network: true
+options:
+  camera_ip: ""
+  camera_port: 8899
+schema:
+  camera_ip: str
+  camera_port: port
